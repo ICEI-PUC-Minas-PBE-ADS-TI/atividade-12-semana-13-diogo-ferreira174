@@ -14,5 +14,203 @@
       "nome": "Usuario Comum",
       "email": "user@abc.com"
     }
+  ],
+
+  "categorias": [
+    { "id": 1, "nome": "Eletrônicos" },
+    { "id": 2, "nome": "Televisões" },
+    { "id": 3, "nome": "Video Games" },
+    { "id": 4, "nome": "Acessórios" }
+  ],
+
+  "produtos": [
+    {
+      "id": 1,
+      "titulo": "PlayStation 5",
+      "descricaoCurta": "Console de nova geração com desempenho alto.",
+      "descricaoCompleta": "PlayStation 5 com GPU/CPU de última geração, SSD ultrarrápido e suporte a jogos em 4K.",
+      "imagem": "https://cdn.awsli.com.br/2500x2500/203/203009/produto/245579020/71q8qo9zhnl-_ac_sl1500_-u3ss9j4o4t.jpg",
+      "categoria": "Video Games",
+      "marcaId": 1,
+      "preco": 3599.0,
+      "tags": ["console", "jogos", "playstation"],
+      "destaque": true
+    },
+    {
+      "id": 2,
+      "titulo": "Xbox Series X",
+      "descricaoCurta": "Console premium com retrocompatibilidade.",
+      "descricaoCompleta": "Xbox Series X com poder gráfico elevado, desempenho confiável e integração com Game Pass.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_928015-MLA91958547741_092025-O.webp",
+      "categoria": "Video Games",
+      "marcaId": 2,
+      "preco": 4299.0,
+      "tags": ["console", "xbox", "jogos"],
+      "destaque": true
+    },
+    {
+      "id": 3,
+      "titulo": "Nintendo Switch OLED",
+      "descricaoCurta": "Portátil e versátil para jogos em qualquer lugar.",
+      "descricaoCompleta": "Nintendo Switch com tela OLED, modo portátil e ampla biblioteca de jogos exclusivos.",
+      "imagem": "https://m.media-amazon.com/images/I/61nqNujSF2L._AC_UF1000,1000_QL80_.jpg",
+      "categoria": "Video Games",
+      "marcaId": 3,
+      "preco": 2499.0,
+      "tags": ["nintendo", "switch", "portatil"],
+      "destaque": false
+    },
+    {
+      "id": 4,
+      "titulo": "Smart TV OLED 65''",
+      "descricaoCurta": "Tela grande com cores perfeitas e HDR.",
+      "descricaoCompleta": "Smart TV OLED 65 polegadas com 4K, suporte a HDR e conectividade smart para streaming.",
+      "imagem": "https://i.zst.com.br/thumbs/12/b/2e/858053069.jpg",
+      "category": "Televisões",
+      "categoria": "Televisões",
+      "marcaId": 5,
+      "preco": 3000.0,
+      "tags": ["tv", "oled", "4k"],
+      "destaque": true
+    },
+    {
+      "id": 5,
+      "titulo": "Smart TV QLED 55''",
+      "descricaoCurta": "Cores vivas e alto brilho.",
+      "descricaoCompleta": "Smart TV QLED 55 polegadas com painel de alto brilho, ideal para ambientes iluminados.",
+      "imagem": "https://m.media-amazon.com/images/I/61pXOuNPgSL._AC_UF1000,1000_QL80_.jpg",
+      "categoria": "Televisões",
+      "marcaId": 4,
+      "preco": 2010.0,
+      "tags": ["tv", "qled", "smart"],
+      "destaque": false
+    },
+    {
+      "id": 6,
+      "titulo": "Headset Gamer Wireless",
+      "descricaoCurta": "Som espacial e microfone removível.",
+      "descricaoCompleta": "Headset com som surround, microfone de alta qualidade e conectividade sem fio de baixa latência.",
+      "imagem": "https://patoloco.com.br/arquivos/produtos/imagens_adicionais/170ca9c18dbdd5e33f9f93e36e61078f54444417.jpeg",
+      "categoria": "Acessórios",
+      "marcaId": 1,
+      "preco": 349.0,
+      "tags": ["audio", "gamer", "wireless"],
+      "destaque": false
+    },
+    {
+      "id": 7,
+      "titulo": "Controle Wireless Pro",
+      "descricaoCurta": "Ergonomia e resposta rápida para jogadores.",
+      "descricaoCompleta": "Controle sem fio compatível com consoles e PC, com gatilhos programáveis e bateria de longa duração.",
+      "imagem": "https://mirandacomputacao.jetassets.com.br/produto/multifotos/hd/20251030110414_1870998130_DMZ.jpg",
+      "categoria": "Acessórios",
+      "marcaId": 2,
+      "preco": 349.0,
+      "tags": ["controle", "gamer", "acessorio"],
+      "destaque": false
+    },
+    {
+      "id": 8,
+      "titulo": "Soundbar Home Theater",
+      "descricaoCurta": "Áudio imersivo para sua TV.",
+      "descricaoCompleta": "Soundbar com subwoofer sem fio, compatível com HDMI e Bluetooth para uma experiência de cinema em casa.",
+      "imagem": "https://www.lg.com/content/dam/channel/wcms/br/images/audio-video/s90ty/gallery/av-soundbar-s90ty-gallery-01.jpg/jcr:content/renditions/thum-1600x1062.jpeg?w=800",
+      "categoria": "Eletrônicos",
+      "marcaId": 5,
+      "preco": 1199.0,
+      "tags": ["audio", "home-theater", "tv"],
+      "destaque": false
+    },
+    {
+      "id": 9,
+      "titulo": "Monitor Gamer 27'' 144Hz",
+      "descricaoCurta": "Resposta rápida e alta taxa de atualização.",
+      "descricaoCompleta": "Monitor 27'' com painel IPS, 144Hz e tempo de resposta baixo, ideal para jogos competitivos.",
+      "imagem": "https://imgs.casasbahia.com.br/55028102/1xg.jpg?imwidth=1000",
+      "categoria": "Eletrônicos",
+      "marcaId": 4,
+      "preco": 3606.0,
+      "tags": ["monitor", "gamer", "144hz"],
+      "destaque": false
+    },
+    {
+      "id": 10,
+      "titulo": "SSD NVMe 2TB",
+      "descricaoCurta": "Armazenamento rápido para jogos e conteúdo.",
+      "descricaoCompleta": "SSD NVMe 2TB com alta velocidade de leitura/escrita, perfeito para instalação de jogos e edição de vídeo.",
+      "imagem": "https://images9.kabum.com.br/produtos/fotos/sync_mirakl/632569/xlarge/SSD-2TB-Kingston-M-2-Nvme-PCie-4-Leitura-6000MB-s-Grava-o-5000MB-s-Nv3-Snv3s-2000g_1781116420.jpg",
+      "categoria": "Eletrônicos",
+      "marcaId": 6,
+      "preco": 899.0,
+      "tags": ["armazenamento", "ssd", "nvme"],
+      "destaque": false
+    }
+  ],
+
+  "comentarios": [
+    { "id": 1, "produtoId": 1, "autor": "Maria", "texto": "Ótima qualidade de som!" },
+    { "id": 2, "produtoId": 5, "autor": "João", "texto": "Muito leve e rápida." }
+  ],
+
+  "favoritos": [1,5,10],
+
+  "avaliacoes": [
+    { "id": 1, "produtoId": 1, "nota": 5 },
+    { "id": 2, "produtoId": 2, "nota": 4 }
+  ],
+
+  "marcas": [
+    { "id": 1, "nome": "Sony" },
+    { "id": 2, "nome": "Microsoft" },
+    { "id": 3, "nome": "Nintendo" },
+    { "id": 4, "nome": "Samsung" },
+    { "id": 5, "nome": "LG" },
+    { "id": 6, "nome": "Kingston" }
+  ],
+
+  "estoque": [
+    { "id": 1, "produtoId": 1, "quantidade": 18 },
+    { "id": 2, "produtoId": 2, "quantidade": 12 },
+    { "id": 3, "produtoId": 3, "quantidade": 30 },
+    { "id": 4, "produtoId": 4, "quantidade": 6 },
+    { "id": 5, "produtoId": 5, "quantidade": 10 },
+    { "id": 6, "produtoId": 6, "quantidade": 45 },
+    { "id": 7, "produtoId": 7, "quantidade": 40 },
+    { "id": 8, "produtoId": 8, "quantidade": 22 },
+    { "id": 9, "produtoId": 9, "quantidade": 14 },
+    { "id": 10, "produtoId": 10, "quantidade": 26 }
+  ],
+
+  "promocoes": [
+    {
+      "id": 1,
+      "produtoId": 1,
+      "titulo": "Desconto PS5 - Fim de Mês",
+      "descricao": "10% de desconto no PlayStation 5 por tempo limitado.",
+      "descontoPercent": 10,
+      "inicio": "2026-06-01",
+      "fim": "2026-06-30",
+      "ativo": true
+    },
+    {
+      "id": 2,
+      "produtoId": 4,
+      "titulo": "Promo TV OLED",
+      "descricao": "15% off na Smart TV OLED 65''.",
+      "descontoPercent": 15,
+      "inicio": "2026-06-10",
+      "fim": "2026-07-10",
+      "ativo": true
+    },
+    {
+      "id": 3,
+      "produtoId": 10,
+      "titulo": "SSD 2TB - Oferta",
+      "descricao": "20% de desconto no SSD NVMe 2TB.",
+      "descontoPercent": 20,
+      "inicio": "2026-06-15",
+      "fim": "2026-07-01",
+      "ativo": false
+    }
   ]
 }

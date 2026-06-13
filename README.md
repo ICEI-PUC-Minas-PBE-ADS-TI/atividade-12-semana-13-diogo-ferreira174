@@ -6,45 +6,49 @@ Para este projeto, além de migrarmos do JSON para o JSON Server, vamos permitir
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Diogo Vieira Teodoro Ferreira
+- Matrícula: 1645894
+- Proposta de projeto escolhida: Produtos
+- Breve descrição sobre seu projeto: Um site de produtos selecionados que consome um backend simulado pelo JSON Server a partir do arquivo db.json.
 
 **Prints do trabalho**
 
 << DADOS DO DB.JSON (ENTIDADE PRINCIPAL E SECUNDÁRIA) >>
 
 ```json
-{
-  "cidades": [
+"produtos": [
     {
       "id": 1,
-      "nome": "Paris",
-      "descricao": "Capital francesa famosa por arte, gastronomia e arquitetura icônica.",
-      "conteudo": "Paris oferece museus de classe mundial, boulevards arborizados e cafés charmosos. Ideal para quem busca história, cultura e experiências gastronômicas.",
-      "pais": "França",
-      "destaque": true,
-      "data": "2025-03-30",
-      "imagemPrincipal": "img/paris.jpg"
+      "titulo": "PlayStation 5",
+      "descricaoCurta": "Console de nova geração com desempenho alto.",
+      "descricaoCompleta": "PlayStation 5 com GPU/CPU de última geração, SSD ultrarrápido e suporte a jogos em 4K.",
+      "imagem": "https://via.placeholder.com/400x250?text=PS5",
+      "categoria": "Video Games",
+      "preco": 4499.0,
+      "tags": ["console", "jogos", "playstation"],
+      "destaque": true
+    },
+  {
+      "id": 2,
+      "titulo": "Xbox Series X",
+      "descricaoCurta": "Console premium com retrocompatibilidade.",
+      "descricaoCompleta": "Xbox Series X com poder gráfico elevado, desempenho confiável e integração com Game Pass.",
+      "imagem": "https://via.placeholder.com/400x250?text=Xbox+Series+X",
+      "categoria": "Video Games",
+      "preco": 4299.0,
+      "tags": ["console", "xbox", "jogos"],
+      "destaque": true
     }
-  ],
-  "atracoes": [
-    {
-      "id": 1,
-      "cidadeId": 1,
-      "nome": "Torre Eiffel",
-      "descricao": "Monumento símbolo de Paris com mirantes panorâmicos.",
-      "imagem": "img/atracoes/torre_eiffel.jpg"
-    }
-  ]
-}
+]
 ```
 
-<< COLOQUE A IMAGEM DA HOME AQUI >>
+<< IMAGEM DA HOME >>
 
-<< COLOQUE A IMAGEM DA TELA DE DETALHES AQUI >>
+![alt text](image.png)
 
+<< IMAGEM DA TELA DE DETALHES >>
+
+![alt text](image-1.png)
 
 
 ## **Orientações Gerais**
@@ -84,6 +88,27 @@ Para iniciar o JSONServer e acessar os arquivos do seu site, siga os seguintes p
       [http://localhost:3000]()
    2. **Site Back End**: abra o navegador e acesse as informações da estrutura de usuários por meio da API REST do JSONServer a partir da seguinte URL: 
       [http://localhost:3000/usuarios](http://localhost:3000/usuarios)
+
+    ## Como executar (rápido)
+
+    1. Instale dependências:
+
+    ```bash
+    npm install
+    ```
+
+    2. Inicie o JSON Server (serve `db/db.json` e arquivos estáticos em `public`):
+
+    ```bash
+    npm start
+    ```
+
+    3. Abra no navegador:
+
+    - Front-end: http://localhost:3000
+    - API: http://localhost:3000/produtos
+
+    Ao alterar `db/db.json`, pare e reinicie o servidor para aplicar mudanças.
 
 Ao criar suas estruturas de dados no arquivo db.json, você poderá obter estes dados através do endereço: http://localhost:3000/SUA_ESTRUTURA, tal qual como foi feito com a estrutura de usuários. **IMPORTANTE**: Ao editar o arquivo db.json, é necessário parar e reiniciar o JSONServer.
 

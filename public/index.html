@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Produtos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+    <header>
+        <div class="container topbar">
+            <div class="brand">
+                <h1>Shop<span class="accent">+</span></h1>
+                <p class="tagline">Produtos selecionados</p>
+            </div>
+            <div class="actions">
+                <input id="search" type="search" placeholder="Pesquisar produtos..." aria-label="Pesquisar" />
+                <button id="themeToggle" aria-label="Alternar tema" class="btn small">🌙</button>
+            </div>
+        </div>
+        <div class="container hero">
+            <div class="hero-text">
+                <h2>Descubra ofertas e novidades</h2>
+                <p>Produtos reais servidos pelo JSON Server — navegue e confira os detalhes.</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="lista">
+                <div id="cards" class="grid"></div>
+                <div id="mensagem"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
